@@ -1,0 +1,1044 @@
+{
+  "version": 1,
+  "comment": "WinMigrate app catalog. Paths use tokens such as {APPDATA}, {LOCALAPPDATA}, {DOCUMENTS}, {USERPROFILE}. 'match' is a regex tested against the program name in Apps & Features. Exclude patterns without a backslash match a file/folder name at any depth.",
+  "apps": [
+    {
+      "name": "Google Chrome",
+      "match": "^Google Chrome$",
+      "winget": "Google.Chrome",
+      "choco": "googlechrome",
+      "processes": [
+        "chrome"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "Mozilla Firefox",
+      "match": "^Mozilla Firefox",
+      "winget": "Mozilla.Firefox",
+      "choco": "firefox",
+      "processes": [
+        "firefox"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "Brave",
+      "match": "^Brave$",
+      "winget": "Brave.Brave",
+      "choco": "brave",
+      "processes": [
+        "brave"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "Vivaldi",
+      "match": "^Vivaldi$",
+      "winget": "Vivaldi.Vivaldi",
+      "choco": "vivaldi",
+      "processes": [
+        "vivaldi"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "Opera",
+      "match": "^Opera Stable",
+      "winget": "Opera.Opera",
+      "choco": "opera",
+      "processes": [
+        "opera"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "Opera GX",
+      "match": "^Opera GX",
+      "winget": "Opera.OperaGX",
+      "choco": "opera-gx",
+      "processes": [
+        "opera"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "LibreWolf",
+      "match": "^LibreWolf",
+      "winget": "LibreWolf.LibreWolf",
+      "choco": "librewolf",
+      "processes": [
+        "librewolf"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "Zen Browser",
+      "match": "^Zen Browser",
+      "winget": "Zen-Team.Zen-Browser",
+      "processes": [
+        "zen"
+      ],
+      "notes": "Profile is handled in the Browsers tab."
+    },
+    {
+      "name": "7-Zip",
+      "match": "^7-Zip",
+      "winget": "7zip.7zip",
+      "choco": "7zip",
+      "registry": [
+        "HKCU\\Software\\7-Zip"
+      ]
+    },
+    {
+      "name": "WinRAR",
+      "match": "^WinRAR",
+      "winget": "RARLab.WinRAR",
+      "choco": "winrar",
+      "settings": [
+        "{APPDATA}\\WinRAR"
+      ],
+      "registry": [
+        "HKCU\\Software\\WinRAR"
+      ]
+    },
+    {
+      "name": "Notepad++",
+      "match": "^Notepad\\+\\+",
+      "winget": "Notepad++.Notepad++",
+      "choco": "notepadplusplus",
+      "processes": [
+        "notepad++"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Notepad++",
+          "exclude": [
+            "backup",
+            "session.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Everything",
+      "match": "^Everything \\d",
+      "winget": "voidtools.Everything",
+      "choco": "everything",
+      "processes": [
+        "Everything"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Everything",
+          "exclude": [
+            "*.db"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PowerToys",
+      "match": "^PowerToys",
+      "winget": "Microsoft.PowerToys",
+      "choco": "powertoys",
+      "processes": [
+        "PowerToys"
+      ],
+      "settings": [
+        {
+          "path": "{LOCALAPPDATA}\\Microsoft\\PowerToys",
+          "exclude": [
+            "Logs",
+            "Updates",
+            "*.log",
+            "etw"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ShareX",
+      "match": "^ShareX",
+      "winget": "ShareX.ShareX",
+      "choco": "sharex",
+      "processes": [
+        "ShareX"
+      ],
+      "settings": [
+        {
+          "path": "{DOCUMENTS}\\ShareX",
+          "exclude": [
+            "Screenshots",
+            "Logs",
+            "Backup"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greenshot",
+      "match": "^Greenshot",
+      "winget": "Greenshot.Greenshot",
+      "choco": "greenshot",
+      "processes": [
+        "Greenshot"
+      ],
+      "settings": [
+        "{APPDATA}\\Greenshot"
+      ]
+    },
+    {
+      "name": "Flow Launcher",
+      "match": "^Flow Launcher",
+      "winget": "Flow-Launcher.Flow-Launcher",
+      "choco": "flow-launcher",
+      "processes": [
+        "Flow.Launcher"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\FlowLauncher",
+          "exclude": [
+            "Logs",
+            "Cache"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ditto",
+      "match": "^Ditto",
+      "winget": "Ditto.Ditto",
+      "choco": "ditto",
+      "processes": [
+        "Ditto"
+      ],
+      "settings": [
+        "{APPDATA}\\Ditto"
+      ]
+    },
+    {
+      "name": "AutoHotkey",
+      "match": "^AutoHotkey",
+      "winget": "AutoHotkey.AutoHotkey",
+      "choco": "autohotkey",
+      "notes": "Your .ahk scripts are normal files - add their folder under Extra folders."
+    },
+    {
+      "name": "Rainmeter",
+      "match": "^Rainmeter",
+      "winget": "Rainmeter.Rainmeter",
+      "choco": "rainmeter",
+      "processes": [
+        "Rainmeter"
+      ],
+      "settings": [
+        "{APPDATA}\\Rainmeter",
+        "{DOCUMENTS}\\Rainmeter"
+      ]
+    },
+    {
+      "name": "f.lux",
+      "match": "^f\\.lux",
+      "winget": "flux.flux",
+      "choco": "f.lux",
+      "processes": [
+        "flux"
+      ],
+      "registry": [
+        "HKCU\\Software\\Michael Herf"
+      ]
+    },
+    {
+      "name": "TreeSize Free",
+      "match": "^TreeSize",
+      "winget": "JAMSoftware.TreeSize.Free",
+      "choco": "treesizefree"
+    },
+    {
+      "name": "WizTree",
+      "match": "^WizTree",
+      "winget": "AntibodySoftware.WizTree",
+      "choco": "wiztree"
+    },
+    {
+      "name": "Rufus",
+      "match": "^Rufus",
+      "winget": "Rufus.Rufus",
+      "choco": "rufus"
+    },
+    {
+      "name": "CPU-Z",
+      "match": "^CPUID CPU-Z",
+      "winget": "CPUID.CPU-Z",
+      "choco": "cpu-z"
+    },
+    {
+      "name": "HWiNFO",
+      "match": "^HWiNFO",
+      "winget": "REALiX.HWiNFO",
+      "choco": "hwinfo"
+    },
+    {
+      "name": "MSI Afterburner",
+      "match": "^MSI Afterburner",
+      "winget": "Guru3D.Afterburner",
+      "choco": "msiafterburner",
+      "processes": [
+        "MSIAfterburner"
+      ],
+      "settings": [
+        "{PROGRAMFILESX86}\\MSI Afterburner\\Profiles"
+      ]
+    },
+    {
+      "name": "Logitech G HUB",
+      "match": "^Logitech G HUB",
+      "winget": "Logitech.GHUB",
+      "choco": "lghub",
+      "processes": [
+        "lghub",
+        "lghub_agent",
+        "lghub_updater"
+      ],
+      "settings": [
+        {
+          "path": "{LOCALAPPDATA}\\LGHUB",
+          "exclude": [
+            "*.log",
+            "cache"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SumatraPDF",
+      "match": "^SumatraPDF",
+      "winget": "SumatraPDF.SumatraPDF",
+      "choco": "sumatrapdf",
+      "processes": [
+        "SumatraPDF"
+      ],
+      "settings": [
+        "{LOCALAPPDATA}\\SumatraPDF\\SumatraPDF-settings.txt"
+      ]
+    },
+    {
+      "name": "Adobe Acrobat Reader",
+      "match": "^Adobe Acrobat( Reader| \\(64-bit\\)|$)",
+      "winget": "Adobe.Acrobat.Reader.64-bit",
+      "choco": "adobereader"
+    },
+    {
+      "name": "TeamViewer",
+      "match": "^TeamViewer",
+      "winget": "TeamViewer.TeamViewer",
+      "choco": "teamviewer"
+    },
+    {
+      "name": "AnyDesk",
+      "match": "^AnyDesk",
+      "winget": "AnyDesk.AnyDesk",
+      "choco": "anydesk",
+      "settings": [
+        "{APPDATA}\\AnyDesk\\user.conf"
+      ]
+    },
+    {
+      "name": "Parsec",
+      "match": "^Parsec",
+      "winget": "Parsec.Parsec",
+      "choco": "parsec",
+      "settings": [
+        "{APPDATA}\\Parsec\\config.txt"
+      ]
+    },
+    {
+      "name": "Visual Studio Code",
+      "match": "^Microsoft Visual Studio Code",
+      "winget": "Microsoft.VisualStudioCode",
+      "choco": "vscode",
+      "processes": [
+        "Code"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Code\\User",
+          "exclude": [
+            "workspaceStorage",
+            "History",
+            "globalStorage",
+            "*.log"
+          ]
+        }
+      ],
+      "export": {
+        "command": "code --list-extensions",
+        "import": "code --install-extension {item} --force"
+      }
+    },
+    {
+      "name": "Cursor",
+      "match": "^Cursor",
+      "winget": "Anysphere.Cursor",
+      "choco": "cursoride",
+      "processes": [
+        "Cursor"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Cursor\\User",
+          "exclude": [
+            "workspaceStorage",
+            "History",
+            "globalStorage"
+          ]
+        }
+      ],
+      "export": {
+        "command": "cursor --list-extensions",
+        "import": "cursor --install-extension {item} --force"
+      }
+    },
+    {
+      "name": "Git",
+      "match": "^Git( version|$)",
+      "winget": "Git.Git",
+      "choco": "git",
+      "settings": [
+        "{USERPROFILE}\\.gitconfig"
+      ]
+    },
+    {
+      "name": "GitHub Desktop",
+      "match": "^GitHub Desktop",
+      "winget": "GitHub.GitHubDesktop",
+      "choco": "github-desktop",
+      "processes": [
+        "GitHubDesktop"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "match": "^Node\\.js",
+      "winget": "OpenJS.NodeJS.LTS",
+      "choco": "nodejs-lts",
+      "settings": [
+        "{USERPROFILE}\\.npmrc"
+      ]
+    },
+    {
+      "name": "PowerShell 7",
+      "match": "^PowerShell 7",
+      "winget": "Microsoft.PowerShell",
+      "choco": "powershell-core",
+      "settings": [
+        "{DOCUMENTS}\\PowerShell"
+      ]
+    },
+    {
+      "name": "Windows Terminal",
+      "match": "^Windows Terminal",
+      "winget": "Microsoft.WindowsTerminal",
+      "choco": "microsoft-windows-terminal",
+      "processes": [
+        "WindowsTerminal"
+      ],
+      "settings": [
+        "{LOCALAPPDATA}\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json"
+      ]
+    },
+    {
+      "name": "Sublime Text",
+      "match": "^Sublime Text",
+      "winget": "SublimeHQ.SublimeText.4",
+      "choco": "sublimetext4",
+      "processes": [
+        "sublime_text"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Sublime Text",
+          "exclude": [
+            "Cache",
+            "Index",
+            "Backup"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JetBrains Toolbox",
+      "match": "^JetBrains Toolbox",
+      "winget": "JetBrains.Toolbox",
+      "choco": "jetbrainstoolbox",
+      "notes": "IDE settings sync through your JetBrains account."
+    },
+    {
+      "name": "Docker Desktop",
+      "match": "^Docker Desktop",
+      "winget": "Docker.DockerDesktop",
+      "choco": "docker-desktop",
+      "settings": [
+        "{USERPROFILE}\\.docker\\config.json"
+      ]
+    },
+    {
+      "name": "PuTTY",
+      "match": "^PuTTY",
+      "winget": "PuTTY.PuTTY",
+      "choco": "putty",
+      "registry": [
+        "HKCU\\Software\\SimonTatham"
+      ]
+    },
+    {
+      "name": "WinSCP",
+      "match": "^WinSCP",
+      "winget": "WinSCP.WinSCP",
+      "choco": "winscp",
+      "settings": [
+        "{APPDATA}\\WinSCP.ini"
+      ],
+      "registry": [
+        "HKCU\\Software\\Martin Prikryl"
+      ]
+    },
+    {
+      "name": "FileZilla",
+      "match": "^FileZilla",
+      "winget": "TimKosse.FileZilla.Client",
+      "choco": "filezilla",
+      "processes": [
+        "filezilla"
+      ],
+      "settings": [
+        "{APPDATA}\\FileZilla"
+      ]
+    },
+    {
+      "name": "Postman",
+      "match": "^Postman",
+      "winget": "Postman.Postman",
+      "choco": "postman",
+      "notes": "Collections sync through your Postman account."
+    },
+    {
+      "name": "Wireshark",
+      "match": "^Wireshark",
+      "winget": "WiresharkFoundation.Wireshark",
+      "choco": "wireshark",
+      "settings": [
+        "{APPDATA}\\Wireshark"
+      ]
+    },
+    {
+      "name": "VirtualBox",
+      "match": "^Oracle VirtualBox|^Oracle VM VirtualBox",
+      "winget": "Oracle.VirtualBox",
+      "choco": "virtualbox",
+      "settings": [
+        {
+          "path": "{USERPROFILE}\\.VirtualBox",
+          "exclude": [
+            "*.log*"
+          ]
+        }
+      ],
+      "notes": "VM disk files are not copied - add their folder under Extra folders."
+    },
+    {
+      "name": "Python 3",
+      "match": "^Python 3\\.\\d+\\.\\d+ \\(",
+      "winget": "Python.Python.3.13",
+      "choco": "python3",
+      "settings": [
+        "{APPDATA}\\pip"
+      ]
+    },
+    {
+      "name": "VLC media player",
+      "match": "^VLC media player",
+      "winget": "VideoLAN.VLC",
+      "choco": "vlc",
+      "processes": [
+        "vlc"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\vlc",
+          "exclude": [
+            "art",
+            "*.log"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MPC-HC",
+      "match": "^MPC-HC",
+      "winget": "clsid2.mpc-hc",
+      "choco": "mpc-hc-clsid2",
+      "processes": [
+        "mpc-hc64",
+        "mpc-hc"
+      ],
+      "registry": [
+        "HKCU\\Software\\MPC-HC"
+      ]
+    },
+    {
+      "name": "PotPlayer",
+      "match": "^PotPlayer",
+      "winget": "Daum.PotPlayer",
+      "choco": "potplayer",
+      "processes": [
+        "PotPlayerMini64",
+        "PotPlayerMini"
+      ],
+      "registry": [
+        "HKCU\\Software\\DAUM"
+      ]
+    },
+    {
+      "name": "foobar2000",
+      "match": "^foobar2000",
+      "winget": "PeterPawlowski.foobar2000",
+      "choco": "foobar2000",
+      "processes": [
+        "foobar2000"
+      ],
+      "settings": [
+        "{APPDATA}\\foobar2000-v2",
+        "{APPDATA}\\foobar2000"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "match": "^Spotify",
+      "winget": "Spotify.Spotify",
+      "choco": "spotify",
+      "processes": [
+        "Spotify"
+      ],
+      "notes": "Spotify refuses to install from an elevated installer on some PCs - if it fails, install it from the link in the report."
+    },
+    {
+      "name": "OBS Studio",
+      "match": "^OBS Studio",
+      "winget": "OBSProject.OBSStudio",
+      "choco": "obs-studio",
+      "processes": [
+        "obs64"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\obs-studio",
+          "exclude": [
+            "logs",
+            "crashes",
+            "updates",
+            "profiler_data",
+            "plugin_config\\obs-browser\\Cache"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Audacity",
+      "match": "^Audacity",
+      "winget": "Audacity.Audacity",
+      "choco": "audacity",
+      "processes": [
+        "Audacity"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\audacity",
+          "exclude": [
+            "SessionData"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HandBrake",
+      "match": "^HandBrake",
+      "winget": "HandBrake.HandBrake",
+      "choco": "handbrake",
+      "processes": [
+        "HandBrake"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\HandBrake",
+          "exclude": [
+            "logs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GIMP",
+      "match": "^GIMP",
+      "winget": "GIMP.GIMP.3",
+      "choco": "gimp",
+      "processes": [
+        "gimp-3.0",
+        "gimp-2.10"
+      ],
+      "settings": [
+        "{APPDATA}\\GIMP"
+      ]
+    },
+    {
+      "name": "Paint.NET",
+      "match": "^paint\\.net",
+      "winget": "dotPDN.PaintDotNet",
+      "choco": "paint.net",
+      "processes": [
+        "paintdotnet"
+      ],
+      "settings": [
+        "{APPDATA}\\paint.net"
+      ]
+    },
+    {
+      "name": "Inkscape",
+      "match": "^Inkscape",
+      "winget": "Inkscape.Inkscape",
+      "choco": "inkscape",
+      "settings": [
+        "{APPDATA}\\inkscape"
+      ]
+    },
+    {
+      "name": "Blender",
+      "match": "^Blender",
+      "winget": "BlenderFoundation.Blender",
+      "choco": "blender",
+      "processes": [
+        "blender"
+      ],
+      "settings": [
+        "{APPDATA}\\Blender Foundation\\Blender"
+      ]
+    },
+    {
+      "name": "Krita",
+      "match": "^Krita",
+      "winget": "KDE.Krita",
+      "choco": "krita",
+      "settings": [
+        "{APPDATA}\\krita",
+        "{LOCALAPPDATA}\\kritarc"
+      ]
+    },
+    {
+      "name": "Plex",
+      "match": "^Plex( Media Player|$)",
+      "winget": "Plex.Plex",
+      "choco": "plex"
+    },
+    {
+      "name": "Discord",
+      "match": "^Discord$",
+      "winget": "Discord.Discord",
+      "choco": "discord",
+      "processes": [
+        "Discord"
+      ],
+      "notes": "Settings sync through your Discord account."
+    },
+    {
+      "name": "Slack",
+      "match": "^Slack",
+      "winget": "SlackTechnologies.Slack",
+      "choco": "slack",
+      "processes": [
+        "slack"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "match": "^Zoom( Workplace|$)",
+      "winget": "Zoom.Zoom",
+      "choco": "zoom",
+      "processes": [
+        "Zoom"
+      ]
+    },
+    {
+      "name": "Microsoft Teams",
+      "match": "^Microsoft Teams$",
+      "winget": "Microsoft.Teams",
+      "choco": "microsoft-teams-new-bootstrapper"
+    },
+    {
+      "name": "Telegram Desktop",
+      "match": "^Telegram Desktop",
+      "winget": "Telegram.TelegramDesktop",
+      "choco": "telegram",
+      "processes": [
+        "Telegram"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Telegram Desktop\\tdata",
+          "exclude": [
+            "user_data",
+            "user_data#*",
+            "emoji",
+            "dumps",
+            "temp",
+            "working"
+          ]
+        }
+      ],
+      "notes": "Copies your logged-in session as well."
+    },
+    {
+      "name": "Signal",
+      "match": "^Signal",
+      "winget": "OpenWhisperSystems.Signal",
+      "choco": "signal",
+      "notes": "Signal history cannot be moved by copying files; use Signal's own transfer feature."
+    },
+    {
+      "name": "WhatsApp",
+      "match": "^WhatsApp",
+      "winget": "9NKSQGP7F2NH",
+      "notes": "Chat history comes back from your phone when you log in."
+    },
+    {
+      "name": "Mozilla Thunderbird",
+      "match": "^Mozilla Thunderbird",
+      "winget": "Mozilla.Thunderbird",
+      "choco": "thunderbird",
+      "processes": [
+        "thunderbird"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Thunderbird",
+          "exclude": [
+            "Crash Reports",
+            "Pending Pings"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KeePass",
+      "match": "^KeePass Password Safe",
+      "winget": "DominikReichl.KeePass",
+      "choco": "keepass",
+      "processes": [
+        "KeePass"
+      ],
+      "settings": [
+        "{APPDATA}\\KeePass"
+      ],
+      "notes": "Your .kdbx database is a normal file - make sure its folder is included."
+    },
+    {
+      "name": "KeePassXC",
+      "match": "^KeePassXC",
+      "winget": "KeePassXCTeam.KeePassXC",
+      "choco": "keepassxc",
+      "processes": [
+        "KeePassXC"
+      ],
+      "settings": [
+        "{APPDATA}\\KeePassXC",
+        "{LOCALAPPDATA}\\KeePassXC"
+      ],
+      "notes": "Your .kdbx database is a normal file - make sure its folder is included."
+    },
+    {
+      "name": "Bitwarden",
+      "match": "^Bitwarden",
+      "winget": "Bitwarden.Bitwarden",
+      "choco": "bitwarden"
+    },
+    {
+      "name": "1Password",
+      "match": "^1Password",
+      "winget": "AgileBits.1Password",
+      "choco": "1password"
+    },
+    {
+      "name": "Dropbox",
+      "match": "^Dropbox",
+      "winget": "Dropbox.Dropbox",
+      "choco": "dropbox"
+    },
+    {
+      "name": "Google Drive",
+      "match": "^Google Drive",
+      "winget": "Google.GoogleDrive",
+      "choco": "googledrive"
+    },
+    {
+      "name": "Obsidian",
+      "match": "^Obsidian",
+      "winget": "Obsidian.Obsidian",
+      "choco": "obsidian",
+      "processes": [
+        "Obsidian"
+      ],
+      "settings": [
+        "{APPDATA}\\obsidian\\obsidian.json"
+      ],
+      "notes": "Vaults are normal folders - include them under Extra folders."
+    },
+    {
+      "name": "Notion",
+      "match": "^Notion$",
+      "winget": "Notion.Notion",
+      "choco": "notion"
+    },
+    {
+      "name": "LibreOffice",
+      "match": "^LibreOffice",
+      "winget": "TheDocumentFoundation.LibreOffice",
+      "choco": "libreoffice-fresh",
+      "processes": [
+        "soffice",
+        "soffice.bin"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\LibreOffice",
+          "exclude": [
+            "*\\backup",
+            "*\\cache"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "qBittorrent",
+      "match": "^qBittorrent",
+      "winget": "qBittorrent.qBittorrent",
+      "choco": "qbittorrent",
+      "processes": [
+        "qbittorrent"
+      ],
+      "settings": [
+        "{APPDATA}\\qBittorrent",
+        {
+          "path": "{LOCALAPPDATA}\\qBittorrent",
+          "exclude": [
+            "logs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "match": "^Steam$",
+      "winget": "Valve.Steam",
+      "choco": "steam",
+      "processes": [
+        "steam",
+        "steamwebhelper"
+      ],
+      "notes": "Games re-download from Steam; point Steam at your old library folder if it is on another drive. Local saves are in the Game saves tab."
+    },
+    {
+      "name": "Epic Games Launcher",
+      "match": "^Epic Games Launcher",
+      "winget": "EpicGames.EpicGamesLauncher",
+      "choco": "epicgameslauncher",
+      "processes": [
+        "EpicGamesLauncher"
+      ]
+    },
+    {
+      "name": "GOG Galaxy",
+      "match": "^GOG GALAXY",
+      "winget": "GOG.Galaxy",
+      "choco": "goggalaxy",
+      "processes": [
+        "GalaxyClient"
+      ]
+    },
+    {
+      "name": "Ubisoft Connect",
+      "match": "^Ubisoft Connect",
+      "winget": "Ubisoft.Connect",
+      "choco": "ubisoft-connect",
+      "processes": [
+        "upc",
+        "UbisoftConnect"
+      ]
+    },
+    {
+      "name": "EA app",
+      "match": "^EA app",
+      "winget": "ElectronicArts.EADesktop",
+      "choco": "ea-app",
+      "processes": [
+        "EADesktop"
+      ]
+    },
+    {
+      "name": "Battle.net",
+      "match": "^Battle\\.net",
+      "winget": "Blizzard.BattleNet",
+      "processes": [
+        "Battle.net"
+      ]
+    },
+    {
+      "name": "Playnite",
+      "match": "^Playnite",
+      "winget": "Playnite.Playnite",
+      "choco": "playnite",
+      "processes": [
+        "Playnite.DesktopApp",
+        "Playnite.FullscreenApp"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\Playnite",
+          "exclude": [
+            "cache",
+            "*.log",
+            "browsercache"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Prism Launcher",
+      "match": "^Prism Launcher",
+      "winget": "PrismLauncher.PrismLauncher",
+      "choco": "prismlauncher",
+      "processes": [
+        "prismlauncher"
+      ],
+      "settings": [
+        {
+          "path": "{APPDATA}\\PrismLauncher",
+          "exclude": [
+            "cache",
+            "logs",
+            "meta",
+            "libraries",
+            "assets"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Minecraft Launcher",
+      "match": "^Minecraft Launcher",
+      "winget": "Mojang.MinecraftLauncher",
+      "choco": "minecraft-launcher",
+      "notes": "Worlds are in the Game saves tab (.minecraft)."
+    }
+  ]
+}
